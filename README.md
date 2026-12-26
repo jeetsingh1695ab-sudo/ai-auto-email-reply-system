@@ -34,9 +34,6 @@ This project automates email communication using Artificial Intelligence and n8n
 7. Email activity can be recorded for tracking.
 
 ## Workflow Screenshots
-
-### AI Auto Email Reply System
-
 ![AI Auto Email Reply System](Screenshot%202026-12-26%20213306.png)
 
 ## Project Benefits
