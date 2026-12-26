@@ -37,7 +37,7 @@ This project automates email communication using Artificial Intelligence and n8n
 
 ### AI Auto Email Reply System
 
-![AI Auto Email Reply System](Screenshot%202026-12-26%20213306.png)
+![AI Auto Email Reply System](Screenshot%202026-12-26%20212646.png)
 ## Project Benefits
 
 - Saves time on repetitive email replies.
