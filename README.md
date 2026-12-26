@@ -35,7 +35,9 @@ This project automates email communication using Artificial Intelligence and n8n
 
 ## Workflow Screenshots
 
-Add the actual n8n workflow screenshot here.
+### AI Auto Email Reply System
+
+![AI Auto Email Reply System](Screenshot%202026-12-26%20213306.png)
 
 ## Project Benefits
 
